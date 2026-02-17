@@ -1,0 +1,6 @@
+# Environment files - ALL variations
+.env
+.env.*
+
+# Explicitly allow the example file
+!.env.example
